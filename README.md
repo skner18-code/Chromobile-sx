@@ -1,11 +1,6 @@
-<div align="center">
+# Chromobile-sx
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Navegador eficiente WELFT de SXcaner: buscador Google/Bing, botones oficiales de Google y Microsoft, Apple iCloud/Siri en preparación, accesos a Sistemobile y MSN correo digital SXcaner, panel de privacidad DEMO honesto, sin APIs externas.
 
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+- Sistemobile: https://sistemobile.ai.studio/
+- MSN correo digital SXcaner: https://msn-digital.ai.studio/
