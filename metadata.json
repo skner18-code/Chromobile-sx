@@ -1,0 +1,6 @@
+{
+  "name": "Chromium Suborigins Explorer & Security Hub",
+  "description": "Interactive browser security explorer and architecture simulator for Chromium's Per-page Suborigins design specification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

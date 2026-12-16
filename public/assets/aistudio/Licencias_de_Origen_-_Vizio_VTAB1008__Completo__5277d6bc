@@ -1,0 +1,45 @@
+﻿====================================================================== RECOPILACIÓN DE LICENCIAS DE ORIGEN - VIZIO TABLET (VTAB1008)
+1. ANDROID OPEN SOURCE PROJECT & APACHE LICENSE 2.0
+Notices for file(s): /system/app/TtsService.apk /system/bin/mtpd /system/framework/bmgr.jar /system/framework/ext.jar /system/framework/framework.jar /system/bin/make_ext4fs /system/lib/libext4_utils.a /system/lib/libext4_utils.so /system/lib/libstorage.a /system/lib/libmock_ril.so /root/sbin/adbd
+Copyright (c) 2009-2010, The Android Open Source Project Copyright 2006, Brian Swetland swetland@frotz.net
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+1. EXPAT (MIT LICENSE)
+Notices for file(s): /system/lib/libexpat.so
+Copyright (c) 1998, 1999, 2000 Thai Open Source Software Center Ltd and Clark Cooper Copyright (c) 2001, 2002, 2003, 2004, 2005, 2006 Expat maintainers.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+1. BSD LICENSES & SYSTEM LIBRARIES (libm, gzip, pppd, ping)
+Notices for file(s): /system/lib/libm.so /system/bin/gzip, /system/lib/libz.so /system/bin/pppd /system/bin/ping
+Copyright (c) 2003, Steven G. Kargl Copyright (c) 2003 Mike Barcroft, David Schultz, Stefan Farfeleder Copyright (C) 1996 The NetBSD Foundation, Inc. Copyright (c) 1985, 1988, 1992, 1993 Regents of the University of California. Copyright (c) 1993, 94 Winning Strategies, Inc. Copyright (C) 1993, 2004 Sun Microsystems, Inc. Copyright (c) 1995-2004 Jean-loup Gailly and Mark Adler (Gzip license) Copyright (c) 1984-2000 Carnegie Mellon University (pppd)
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+1. APPLE COMPUTER, INC. (WebCore)
+Notices for file(s): /system/lib/libwebcore.a /system/lib/libwebcore.so
+Copyright (C) 2003, 2004, 2005, 2006 Apple Computer, Inc. All rights reserved.
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+3. Neither the name of Apple Computer, Inc. nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+1. UNICODE, INC. LICENSE AGREEMENT
+UNICODE, INC. LICENSE AGREEMENT - DATA FILES AND SOFTWARE
+Copyright © 1991-2008 Unicode, Inc. All rights reserved. Distributed under the Terms of Use in http://www.unicode.org/copyright.html. Permission is hereby granted, free of charge, to any person obtaining a copy of the Unicode data files and any associated documentation to deal in the Data Files or Software without restriction.
+1. W3C LICENSE
+Copyright (c) 2000 World Wide Web Consortium, (Massachusetts Institute of Technology, Institut National de Recherche en Informatique et en Automatique, Keio University). All Rights Reserved.
+1. NODE.JS SNIPPETS / RYAN DAHL
+Copyright (c) 2010 Ryan Lienhart Dahl. All rights reserved. Permission is hereby granted, free of charge, to any person obtaining a copy and associated documentation files, to deal in the Software without restriction.
+1. SQLITE JAVA WRAPPER LICENSE
+Copyright (c) 2002, 2003, Stefan Haustein, Oberhausen, Rhld., Germany. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files.
+1. INDEPENDENT JPEG GROUP (IJG) - libjpeg.so
+Notices for file(s): /system/lib/libjpeg.so
+This software is copyright (C) 1991-1998, Thomas G. Lane. All Rights Reserved. Permission is hereby granted to use, copy, modify, and distribute this software for any purpose without fee.
+1. FREETYPE PROJECT LICENSE
+The FreeType Project LICENSE (2006-Jan-27) Copyright 1996-2002, 2006 by David Turner, Robert Wilhelm, and Werner Lemberg. The FreeType Project is distributed in several archive packages; this license applies to all files found in such packages.
+1. GNU GENERAL PUBLIC LICENSE (GPL v2) & LGPL v2.1
+Notices for file(s): /system/bin/iptables /system/lib/libext.a /system/lib/libiptc.a
+GNU GENERAL PUBLIC LICENSE, Version 2, June 1991 Copyright (C) 1989, 1991 Free Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139 USA Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.
+GNU LIBRARY GENERAL PUBLIC LICENSE, Version 2, June 1991 Copyright (C) 1991 Free Software Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307 USA
