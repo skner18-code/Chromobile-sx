@@ -172,7 +172,7 @@ export const ChromobilSXBrowser: React.FC<ChromobilSXBrowserProps> = ({ onNaviga
           className="pointer-events-none absolute -bottom-24 -right-20 w-80 h-80 rounded-full bg-blue-600/15 blur-3xl"
         />
 
-        <div className="relative z-10 max-w-4xl mx-auto text-center space-y-4">
+        <div className="relative z-10 max-w-4xl mx-auto text-center space-y-4"><img src="/assets/chromobilsx-logo.png" alt="Logo de ChromobilSX" className="mx-auto w-28 h-28 sm:w-36 sm:h-36 rounded-3xl object-cover border border-cyan-400/40 shadow-2xl" />
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900/90 border border-cyan-400/40 text-cyan-300 text-xs font-semibold tracking-wide uppercase shadow-[0_0_15px_rgba(6,182,212,0.25)]">
             <Compass className="w-3.5 h-3.5 text-cyan-400" />
             <span>Navegador Eficiente Estilo WELFT &bull; ChromobilSX</span>

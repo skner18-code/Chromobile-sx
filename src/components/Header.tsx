@@ -28,7 +28,7 @@ export const Header: React.FC<HeaderProps> = ({ activeTab, setActiveTab }) => {
             className="flex items-center space-x-3 text-left focus:outline-none group cursor-pointer"
           >
             <div className="bg-gradient-to-tr from-cyan-500 to-blue-600 p-2 rounded-xl shadow-[0_0_15px_rgba(6,182,212,0.4)] flex items-center justify-center group-hover:shadow-[0_0_20px_rgba(6,182,212,0.6)] transition-all">
-              <Compass className="w-5 h-5 text-slate-950 font-bold" />
+              <img src="/assets/chromobilsx-logo.png" alt="Logo de ChromobilSX" className="w-8 h-8 rounded-lg object-cover" />
             </div>
             <div>
               <div className="flex items-center gap-2">
